@@ -2,6 +2,7 @@
 * Review, functions, code organization and reuse, projects, problem examples with solutions
 * Importing libraries
 * Downloading new libraries (conda? pip?) and using them
+* What is git? How do programmers share code?
 
 
 # Hackaday #2
