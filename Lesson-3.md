@@ -3,4 +3,4 @@
 
 
 # Hackaday
-# Show examples of python scripts and apps that make your life easier
+* Show examples of python scripts and apps that make your life easier
