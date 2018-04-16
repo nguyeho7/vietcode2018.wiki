@@ -1,5 +1,6 @@
 # Lesson 2
 * String formatting, pretty printing, len(), concatenation, indexing, upper(), lower(), find() and other functions
+* Unicode? Show them how to lookup unicodes and use them using \u
 
 ## String
 * Last lesson we mentioned variables and data types. Strings are very important, as they contain textual data
