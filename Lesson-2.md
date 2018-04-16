@@ -1,5 +1,5 @@
 # Lesson 2
-* String formatting, pretty printing, len(), concatenation, indexing, upper(), lower() and other functions
+* String formatting, pretty printing, len(), concatenation, indexing, upper(), lower(), find() and other functions
 
 ## String
 * Last lesson we mentioned variables and data types. Strings are very important, as they contain textual data
@@ -24,7 +24,7 @@ print(x_zase_malym)
 
 ```
 x = "Texty text"
-print(x[0]) # In programming, we commonly index from 0, so x[0] is the first letter
+print(x[0]) # In programming, we commonly index from 0, so x[0] is the first letter T
 ```
 
 ```
@@ -50,11 +50,88 @@ vysledek = "vazis {} kilo".format(str(vaha))
 ```
 
 ## Escaping characters
-* backslash
+* We encapsulate strings in "", so how do we write "" inside a string? We use escaping. By adding the \ sign, the quote sign loses it's power and becomes a regular character.
+* You can also add a newline using the \n character
+* Alternatively, use single quotes
+```
+x = "Petr rekl \"Ahoj.\""
+y = 'Maria mu odpovedela "Cauky"'
+```
 
 ## Pretty printing
 * Finally, we combine all this with the print function
+* For print, you can insert a single string like this:
+```
+print("text")
+```
+* You can also insert a variable number of additional parameters and they all get printed with a space
+* No need to convert the values!
+```
+print("text", 123, 85, "kg")
+```
 
 ## Exercises
+* Can you improve the print in your previous scripts using string building?
+
+```python
+vek = input("Kolik je ti let? ")
+let_do_duchodu = 65 - int(vek)
+odpoved = "Zbyva ti {} let do duchodu!".format(let_do_duchodu)
+print(odpoved) 
+```
+* Write a script that reads the input of a user and tells him how many characters he wrote
+* Don't build the output string using +
+
+```python
+vstup = input("Napis text ")
+pocet_znaku = len(vstup)
+odpoved = "Napsal jsi {} znaku!".format(pocet_znaku)
+print(odpoved) 
+```
+* Write a script that asks for 3 names and uses them in one sentence of their choosing
+* Note: we will improve this later with lists
+```python
+jmeno_1 = input("Napis prvni jmeno")
+jmeno_2 = input("Napis druhe jmeno")
+jmeno_3 = input("Napis treti jmeno")
+odpoved = "{}, {} a {} se potkali v hospode a dali si pivo".format(jmeno_1, jmeno_2, jmeno_3)
+print(odpoved) 
+```
+* READING exercise
+* What is x[3]? 
+* What is x[6]?
+* What is x[5:8]?
+```
+x = "kaktus klobasa kolovratek krab"
+```
+* Write a script that yells back at you whatever you tell it. You will use upper()
+```python
+vstup = input("Co delas ")
+odpoved = vstup.upper() + "!!!"
+print(odpoved) 
+```
+* Draw a x-mas tree. Use a single print function and any string concatenation method you like
+* Note, we will improve this using loops later on
+```
+x = '''
+   *
+  ***
+ *****
+*******
+ *****
+   *
+'''
+```
+* Draw a 4 x 4 empty rectangle using string .format() and \n 
+* Note, we will also improve this using loops later on
+
+```
+radek = "****"
+sloupec = "*  *"
+vysledek = "{}\n{}\n{}\n{}".format(radek, sloupec, sloupec, radek)
+```
 
 ## Notes
+* Indexing needs to be practiced specifically.
+* By adding string format and printing, people get confused by all the choice they suddenly have. Remind them to know *what type* their data is
+* It is common to add the string.format() inside the print function, but maybe leave them separate this lesson, or explain them explicitly what happens
