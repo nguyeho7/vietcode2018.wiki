@@ -130,6 +130,12 @@ radek = "****"
 sloupec = "*  *"
 vysledek = "{}\n{}\n{}\n{}".format(radek, sloupec, sloupec, radek)
 ```
+* print out "Alenka rekla: "Bez mi koupit rohliky, Honzo."" using single quotes AND escaping
+```
+print( "Alenka rekla: \"Bez mi koupit rohliky, Honzo.\"")
+print( 'Alenka rekla: "Bez mi koupit rohliky, Honzo."')
+
+```
 
 ## Notes
 * Indexing needs to be practiced specifically.
