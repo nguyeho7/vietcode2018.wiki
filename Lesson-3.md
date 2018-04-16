@@ -51,7 +51,7 @@ for val in my_list:
 
 * Write a script that first asks for one number n, then asks for n numbers from the user. Afterwards, it prints each number squared (multiplied by itself)
 
-*
+* What are lists good for? Make a list of your favourite meals, iterate through them using for and print their names
 
 ## Notes
 * People confuse lists and indexing a lot
