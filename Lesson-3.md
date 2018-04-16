@@ -1,5 +1,5 @@
 # Lesson 3
-* Lists, again len() and indexing, iterating using for loop, range, append, delete
+* Lists, again len() and indexing, iterating using for loop, range, append, delete, pop
 ## List
 * Sometimes we want to have several variables. Instead of creating and naming 
 each variable by hand, we can create a list. A list contains several values.
@@ -46,6 +46,13 @@ my_list = [1,2,3]
 for val in my_list:
     print(value)
 ```
+
+# Exercise
+
+* Write a script that first asks for one number n, then asks for n numbers from the user. Afterwards, it prints each number squared (multiplied by itself)
+
+*
+
 ## Notes
 * People confuse lists and indexing a lot
 * They shouldn't name their list "list"
