@@ -1,5 +1,6 @@
 # Lesson 3
 * Lists, again len() and indexing, iterating using for loop, range, append, delete, pop
+* Joining lists
 ## List
 * Sometimes we want to have several variables. Instead of creating and naming 
 each variable by hand, we can create a list. A list contains several values.
