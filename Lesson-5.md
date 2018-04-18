@@ -3,3 +3,4 @@ Dictonaries, sets, keyword in, iterating through keys and values, maybe compare 
 
 # Extra
 * Some examples from Cracking the coding interview
+* (relatively) easy tasks used during conding interviews, I can provide apple and facebook ones.
