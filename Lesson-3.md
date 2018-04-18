@@ -55,6 +55,8 @@ for val in my_list:
 
 * Write a script that asks the user for their favourite songs. When the user types "exit", it prints each song on a separate line.
 
+* Write a script that first asks you for the number of students. Then you tell it each students' shoe size. The script should print out the average
+
 ## Notes
 * People confuse lists and indexing a lot
 * They shouldn't name their list "list"
