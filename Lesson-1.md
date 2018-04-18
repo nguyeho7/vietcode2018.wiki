@@ -84,12 +84,6 @@ print(z)
 ## Exercises
 * Write a program that gets your age and tells you how many years you have left before you retire. (The age of retirement should be 65.
 You will only need input(), print(), int(), str() and float() for casting
-```python
-def input_age():
-    vek = input("Kolik je ti let? ")
-    let_do_duchodu = 65 - int(vek)
-    print("Zbyva ti " + str(let_do_duchodu) + " let do duchodu!")
-```
 
 ```python
 # expected output at this point
@@ -101,14 +95,6 @@ print(odpoved)
 ```
 * Write a program asks you for your weight and height and calculates your BMI. Lookup the BMI formula on wikipedia. Use meters instead of centimeters
 You will only need input(), print(), str() and float() for casting
-
-```python
-def calculate_bmi():
-    vaha = float(input("Kolik vazis? (v kg)"))
-    vyska = float(input("Kolik meris? (v metrech)"))
-    bmi = vaha / vyska ** 2
-    print(bmi)
-```
 
 ```python
 # expected output at this point
