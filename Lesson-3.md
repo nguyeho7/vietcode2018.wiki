@@ -53,6 +53,8 @@ for val in my_list:
 
 * What are lists good for? Make a list of your favourite meals, iterate through them using for and print their names
 
+* Write a script that asks the user for their favourite songs. When the user types "exit", it prints each song on a separate line.
+
 ## Notes
 * People confuse lists and indexing a lot
 * They shouldn't name their list "list"
