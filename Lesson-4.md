@@ -4,6 +4,7 @@
 * Nested conditions
 * Indentation, function scope (VERY HARD)
 * For any kind of logic or control flow, we need conditional statements. 
+* control statements: break, continue
 
 ## Booleans
 * **NOTE** Drawing a decision tree at this point helps a lot
