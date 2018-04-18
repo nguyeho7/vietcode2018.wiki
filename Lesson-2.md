@@ -125,7 +125,12 @@ x = '''
 ```
 * Draw a 4 x 4 empty rectangle using string .format() and \n 
 * Note, we will also improve this using loops later on
-
+```
+****
+*  *
+*  *
+****
+```
 ```
 radek = "****"
 sloupec = "*  *"
