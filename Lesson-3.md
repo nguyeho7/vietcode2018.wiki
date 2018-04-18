@@ -9,10 +9,11 @@ x2 = 2
 x3 = 3
 my_list = [1,2,3] 
 ```
-* We access the variables in the list using indexing
+* We access the variables in the list using indexing just like in strings!
 ```
 my_list = [1,2,3]
 print(my_list[0]) # output first element of the list
+print(my_list[2]) # output the third element of the list
 ```
 * To add to a list, we can use either insert() with a position parameters, or append() to add to the end
 ```
@@ -46,6 +47,12 @@ my_list = [1,2,3]
 for val in my_list:
     print(value)
 ```
+* Now we can use a for loop to iterate through values in a list. We can also use them to repeat commands! For that we use the range() function (explain generators at this point?...)
+```
+for x in range(5): # x will contain 0 1 2 3 4 but we ignore it
+    print("ahoj")
+```
+
 
 # Exercise
 
@@ -53,11 +60,11 @@ for val in my_list:
 
 * What are lists good for? Make a list of your favourite meals, iterate through them using for and print their names
 
-* Write a script that asks the user for their favourite songs. When the user types "exit", it prints each song on a separate line.
+* Write a script that asks the user for their 6 favourite songs. Afterwards, it prints each song on a separate line.
 
 * Write a script that first asks you for the number of students. Then you tell it each students' shoe size. The script should print out the average
 
-## Notes
+# Notes
 * People confuse lists and indexing a lot
 * They shouldn't name their list "list"
 * We should go through loops very carefully. 
