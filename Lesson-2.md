@@ -52,11 +52,15 @@ vysledek = "vazis {} kilo".format(str(vaha))
 
 ## Escaping characters
 * We encapsulate strings in "", so how do we write "" inside a string? We use escaping. By adding the \ sign, the quote sign loses it's power and becomes a regular character.
-* You can also add a newline using the \n character
 * Alternatively, use single quotes
 ```
 x = "Petr rekl \"Ahoj.\""
 y = 'Maria mu odpovedela "Cauky"'
+```
+* If you want to make a new line in python, you have to use a special combination of charaters, \n
+* How would you print "\n"? Why, using escaping again! The escape character always modified the next character
+```
+print("\\n")
 ```
 
 ## Pretty printing
