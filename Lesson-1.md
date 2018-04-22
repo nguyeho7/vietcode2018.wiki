@@ -20,7 +20,7 @@ z = z + 5 # Remember to read this from right to left!
 
 x + 4 = 5 # an equation, not usable! Some languages allow formulas, though
 ```
-
+*TODO*: Add pythagoras as an example
 ## Data types, casting
 * *NOTE: specify difference between float and integers*
 
