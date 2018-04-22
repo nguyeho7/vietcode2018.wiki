@@ -31,28 +31,6 @@ print(my_list)
 lecturers = ["Dacos", "Dagy"]
 print("there are " + str(len(lecturers)) " lecturers")
 ```
-## Iteration
-* The main point of programming is to automate tasks. We want to print every value in a list
-```
-my_list = [1,2,3]
-print(my_list[0])
-print(my_list[1])
-print(my_list[2])
-```
-* You can see this is not feasible longterm, so that's why we have control structures that repeat commands for us. The first one being a for loop
-* The syntax is in the example
-* val is a **variable** that contains the current value of my_list. The for command goes through "my_list, saves the value to val and let's you work with it
-* This is the first time we use indenting. Only the indented code in a loop gets executed
-```
-my_list = [1,2,3]
-for val in my_list:
-    print(value)
-```
-* Now we can use a for loop to iterate through values in a list. We can also use them to repeat commands! For that we use the range() function (explain generators at this point?...)
-```
-for x in range(5): # x will contain 0 1 2 3 4 but we ignore it
-    print("ahoj")
-```
 
 
 # Exercise
