@@ -85,20 +85,22 @@ not ((5 > 4) or (3 == 5))
 ```
 
 * Make a script that takes a number between 0 and 100 (check it!) and gives it a university grading
+```
 * less than 50 points: print F
 * between 50 and 59 points: print E
 * 60-69:  D
 * 70-79:  C
 * 80-89:  B
 * 90-100: A 
-
+```
 * program a simple ATM @Dacos
+```
 * let the user input his card number, pin and how much money he wants
 * If the card is not 43-1199223344, say "wrong card!"
 * if the card is correct, proceed to check the pin. If the pin is not 3194, say "wrong pin!"
 * if both card and pin are correct, check if he has enough money on his account (1000,- czk) he can take out
 * If he has, say "Ok, paying [number] Kc, otherwise say "not enough money on your account"
-
+```
 # Hackaday #1
 * Ifs are a big part of computing, we can show them examples of scripts that make our lives better. If someone has a good suggestion, you can do live coding
 # Notes
