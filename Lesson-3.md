@@ -1,4 +1,4 @@
-# Lesson 4
+# Lesson 3
 * Conditionals if, not
 * Boolean algebra intro
 * Nested conditions
