@@ -29,7 +29,7 @@ my_list.append(3)
 print(my_list)
 ```
 * If you ever want to know how many values there are in a list, you can use the len() function. The len() function tells you how many items a list has
-
+```
 lecturers = ["Dacos", "Dagy"]
 lecturers_count = len(lecturers)
 print("there are " + str(lecturers_count) " lecturers")
