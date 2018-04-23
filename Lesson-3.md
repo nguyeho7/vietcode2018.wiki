@@ -99,7 +99,8 @@ not ((5 > 4) or (3 == 5))
 * if both card and pin are correct, check if he has enough money on his account (1000,- czk) he can take out
 * If he has, say "Ok, paying [number] Kc, otherwise say "not enough money on your account"
 
-
+# Hackaday #1
+* Ifs are a big part of computing, we can show them examples of scripts that make our lives better. If someone has a good suggestion, you can do live coding
 # Notes
 * People often try to put the results of a function in a if statement
 ```
