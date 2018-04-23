@@ -1,54 +1,115 @@
-# Lesson 3
-* Lists, again len() and indexing, append, delete, pop
-* Joining lists
-* Strings, len(), concatenation, indexing, upper(), lower(), find()
-## List
-* Sometimes we want to have several variables. Instead of creating and naming 
-each variable by hand, we can create a list. A list contains several values.
+# Lesson 4
+* Conditionals if, not
+* Boolean algebra intro
+* Nested conditions
+* Indentation, function scope (VERY HARD)
+* For any kind of logic or control flow, we need conditional statements. 
+
+## Booleans
+* For conditionals, we work with the boolean data type, which is either True or False
+* Note a boolean is a data type we can assign to a variable!
+* We create a boolean using comparison operators
 ```
-x1 = 1
-x2 = 2
-x3 = 3
-my_list = [1,2,3] 
+# Basic comparison operators
+x = 3 # This is not equal! This is a declaration!
+x > 3 # False
+x >= 3 # True
+x < 5  # True
+x <= 2  # False
+x == 3  # is x equal to three? Yes!
+x != 4  # is x not equal to 4? Yes!
+y = x != 4  # Evaluate x is not equal to 4, save the result to y
 ```
-* We access the variables in the list using indexing just like in strings!
+## Conditionals
+* the basic conditional is if <expression>:
+* If the logical expression is true, the if will run the indented commands. Otherwise nothing will happen
+* We also have else. If the condition in the if evaluates to False, the else branch gets run. Either the code in the if section runs, or the code in the else section runs. Never both!
 ```
-my_list = [1,2,3]
-print(my_list[0]) # output first element of the list
-print(my_list[2]) # output the third element of the list
-```
-* To add to a list, we can use either insert() with a position parameters, or append() to add to the end
-```
-my_list = []
-my_list.append(1)
-my_list.append(2)
-my_list.append(3)
-print(my_list)
-my_list.insert(0,0) # add to beginning I think
-print(my_list) 
-```
-* Just like strings (in fact, strings can in some languages be seen as a list of characters), you can use the len() function!
-```
-lecturers = ["Dacos", "Dagy"]
-print("there are " + str(len(lecturers)) " lecturers")
+x = 4
+if x == 4:
+    print("this should be print out)
+print("This should also be print out")
 ```
 
+```
+x = 4
+if x == 4:
+    print("this should be print out)
+else:
+    print("This should NOT be print out")
+print("This should be print out again")
+``` 
+## Boolean algebra
+* To combine conditions, we can use **and** and **or** operators
+* To invert a truth value use **not**
+* **NOTE** make truth value tables
 
-# Exercise
+## Nested conditions
+* For more complex schemes, we can nest if statements in each other.
+* It is often better to combine them into **and** statements, sometimes it is not possible
+```
+if x < 4:
+    if x > 2:
+        print("x is between 4 and 2")
+# OR
+if x < 4 and x > 2:
+    print("x is between 4 and 2")
+```
 
-* Write a script that first asks for one number n, then asks for n numbers from the user. Afterwards, it prints each number squared (multiplied by itself)
+## Exercises
+Upgrade your scripts from the first and second lesson.
+* For the age calculator, test if their age is over 65 and output something different
+* For the BMI calculator, do a quick check if people used meters instead of centimeters (the height should be over 100cm, for example)
+* Make a script that takes 2 numbers and says which one is bigger (note, don't just print the number, tell which one is larger! I.e. the first or the second)
+* Make a script that takes a numberic input and gives you it's absolute value (if x is -5, it prints 5)
+* Create a calculator! A script that asks you for 2 numbers, then asks you whether you want to add, subtract, multiply or divide them. Use if for the resposne and do the operation
+* Tell if a user has high blood pressure. A user has high blood pressure if his systolic pressusure is more than 120 or diastolic pressure is higher than 80. The script should ask the users for both values and respond whether he has high blood pressure or not
+```
+systolic = int(input("Give me your systolic pressure:"))
+diastolic = int(input("Give me your diastolic pressure:"))
+if (systolic > 120) or (diastolic > 80):
+    print("High pressure")
+else:
+    print("Low pressure")
 
-* What are lists good for? Make a list of your favourite meals, iterate through them using for and print their names
+```
 
-* Write a script that asks the user for their 6 favourite songs. Afterwards, it prints each song on a separate line.
+* reading exercises - What will happen? Try to guess before running it in the python shell
+```
+(5 > 4) and (3 == 5)
+not (5 > 4)
+(5 > 4) or (3 == 5)
+not ((5 > 4) or (3 == 5))
+(True and True) and (True == False)
+(not False) or (not True)
+```
 
-* Write a script that first asks you for the number of students. Then you tell it each students' shoe size. The script should print out the average
+* Make a script that takes a number between 0 and 100 (check it!) and gives it a university grading
+* less than 50 points: print F
+* between 50 and 59 points: print E
+* 60-69:  D
+* 70-79:  C
+* 80-89:  B
+* 90-100: A 
+
+* program a simple ATM @Dacos
+* let the user input his card number, pin and how much money he wants
+* If the card is not 43-1199223344, say "wrong card!"
+* if the card is correct, proceed to check the pin. If the pin is not 3194, say "wrong pin!"
+* if both card and pin are correct, check if he has enough money on his account (1000,- czk) he can take out
+* If he has, say "Ok, paying [number] Kc, otherwise say "not enough money on your account"
+
 
 # Notes
-* People confuse lists and indexing a lot
-* They shouldn't name their list "list"
-* We should go through loops very carefully. 
-* We can't assign while looping, try to *softly* explain why. (Concurrent write error)
+* People often try to put the results of a function in a if statement
+```
+if x = input() < 3: 
+```
 
-# Hackaday
-* Show examples of python scripts and apps that make your life easier
+Discourage that
+* People also tend to insert too many statements into one if
+```
+if x > 4 and 5:
+    <code>
+```
+Is semantically wrong, because x > 4 gets evaluated to 4 and then you compare True and 5.
