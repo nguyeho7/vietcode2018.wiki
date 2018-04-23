@@ -171,7 +171,6 @@ print( 'Alenka rekla: "Bez mi koupit rohliky, Honzo."')
 ## Extras
 * String.split() to create a list out of a string
 * " ".join(list) to get a string out of a list
-## Notes
 
 # Notes
 * People confuse lists and indexing a lot
