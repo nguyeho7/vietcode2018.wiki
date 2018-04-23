@@ -1,5 +1,5 @@
 # Lesson 5
-Dictonaries, sets, keyword in, iterating through keys and values, maybe compare running time of a list and dictionary?
+* while loops, control flow, transforming between while and flow
 
 # Extra
 * Some examples from Cracking the coding interview
