@@ -8,7 +8,7 @@
 ## Exercises
 * Import the time library, read up the sleep() and time() function
 * Create a script that counts down 4 seconds and lets the user write "The quick brown fox jumps over the lazy dog"
-* Afterwards, it validates the imput (you can do both == compare or loop through the string
+* Afterwards, it validates the input (you can do both == compare or loop through the string
 * finally, it tells the time elapsed between start of the input and when user wrote the new line, calculate words per minute
 ```
 # @Andrej
