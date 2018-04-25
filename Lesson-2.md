@@ -91,14 +91,7 @@ print("\\n")
 ```
 
 ## Exercises
-* Can you improve the print in your previous scripts using string building?
 
-```python
-vek = input("Kolik je ti let? ")
-let_do_duchodu = 65 - int(vek)
-odpoved = "Zbyva ti {} let do duchodu!".format(let_do_duchodu)
-print(odpoved) 
-```
 * Write a script that reads the input of a user and tells him how many characters he wrote
 
 ```python
