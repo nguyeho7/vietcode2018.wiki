@@ -106,5 +106,7 @@ print(bmi)
 ```
 # Notes
 Add to list of required functions to each assignment
+
 input is difficult, describe exactly what it does
+
 terminal vs source code
