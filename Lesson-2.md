@@ -171,3 +171,5 @@ print( 'Alenka rekla: "Bez mi koupit rohliky, Honzo."')
 * We should go through loops very carefully. 
 * We can't assign while looping, try to *softly* explain why. (Concurrent write error)
 * Indexing needs to be practiced specifically.
+* split list and string and put exercise in between
+* bring back join and split
